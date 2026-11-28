@@ -1,0 +1,27 @@
+# Secrets
+.env
+.env.*
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Environnement virtuel
+.venv/
+
+# Chroma
+src/assistant_carthage_air/chroma_db/
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Base de données générée
+src/assistant_carthage_air/data/carthage_air.sqlite
